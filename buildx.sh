@@ -22,7 +22,7 @@ sudo systemctl restart dbus
 sudo docker buildx create --name multiarch --use
 sudo docker buildx inspect --bootstrap
 
-IMAGE_NAME="registry.cn-hangzhou.aliyuncs.com/xingfub/memos:0.25.1"
+IMAGE_NAME="registry.cn-hangzhou.aliyuncs.com/xingfub/memos:0.30.0"
 sudo docker buildx build \
   --platform linux/amd64,linux/arm64,linux/arm/v7 \
   -t "$IMAGE_NAME" \

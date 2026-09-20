@@ -1,6 +1,6 @@
 #!/bin/bash
 
-IMAGE_NAME="xingfub/memos:0.25.1"
+IMAGE_NAME="xingfub/memos:0.30.0"
 CONTAINER_NAME="memos"
 
 # 删除镜像，构建镜像

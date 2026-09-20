@@ -1,4 +1,4 @@
-FROM xingfub/memos:0.25.1
+FROM xingfub/memos:0.30.0
 
 COPY ../src/ /app/src
 COPY ../nginx/yps.conf /etc/nginx/http.d/default.conf

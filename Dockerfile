@@ -1,6 +1,6 @@
 
 
-FROM neosmemo/memos:0.25.1
+FROM neosmemo/memos:0.30.0
 
 RUN sed -i 's/dl-cdn.alpinelinux.org/mirrors.aliyun.com/g' /etc/apk/repositories && \
     apk update && \
@@ -47,5 +47,6 @@ EXPOSE 80 3000 5230
 RUN chmod +x /usr/local/memos/memos /entry.sh
 
 # 核心：ENTRYPOINT 执行脚本，CMD置空
-ENTRYPOINT ["/entry.sh"]
-CMD []
+# 树霉派设备使用下面这个，使用sh文件会报文件格式错误无法启动
+ENTRYPOINT []
+CMD ["sh", "-c", "nginx & python /app/src/main.py & /usr/local/memos/memos & exec sleep infinity"]
