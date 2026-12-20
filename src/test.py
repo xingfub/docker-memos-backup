@@ -9,12 +9,13 @@ sys.path.append(os.path.dirname(os.path.abspath(__file__)))
 
 
 from backup.utils.webdavUtils import WebDAVClient
-config={
-    "url":"https://alist.xingfub.dpdns.org/dav/",
-    "username":"admin",
-    "password":"ALISThu0303"}
-client = WebDAVClient(config)
-client.upload_file("../local/memos_prod.db","a/tools/a.db")
+from backup.utils.mailutils import main
+# config={
+#     "url":"https://alist.xingfub.dpdns.org/dav/",
+#     "username":"admin",
+#     "password":"ALISThu0303"}
+# client = WebDAVClient(config)
+# client.upload_file("../local/memos_prod.db","a/tools/a.db")
 
 # config={
 #     "url":"https://dav.jianguoyun.com/dav/imemos/",
@@ -23,3 +24,8 @@ client.upload_file("../local/memos_prod.db","a/tools/a.db")
 # client = WebDAVClient(config)
 # print(client.list_file("/"))
 # client.upload_file("../local/memos_prod.db","a.db")
+
+localDbFile="memos_prod.db"
+remoteFileName="ab.db"
+config={"to_email":"proud2008@qq.com"}
+main(localDbFile,remoteFileName,config)
