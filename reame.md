@@ -12,3 +12,12 @@ ss -tulnp | grep memos
 /usr/local/memos/memos &
 # 停止memos
 pkill memos
+
+
+github  https://github.com/xingfub/docker-memos-backup.git (fetch)
+github  https://github.com/xingfub/docker-memos-backup.git (push) 
+origin  https://gitee.com/chxin/docker-memos.git (fetch)
+origin  https://gitee.com/chxin/docker-memos.git (push)
+origin  https://github.com/xingfub/docker-memos-backup.git (push) 
+
+
